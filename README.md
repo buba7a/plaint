@@ -4,6 +4,8 @@
 
 ## Highlights
 
+<img width="961" height="357" alt="Screenshot 2026-12-17 014851" src="https://github.com/user-attachments/assets/731ad18e-051b-407d-b8ad-30ce84047833" />
+
 - **Select to Copy** — select text and it's automatically copied.
 - **Context action grid** — everyday editing actions in a compact 3×3 layout.
 - **Clipboard history** — quickly retrieve previously copied text.
