@@ -1,3 +1,5 @@
+<img width="568" height="305" alt="Screenshot 2026-12-17 014516" src="https://github.com/user-attachments/assets/1a35c6cd-56f8-4dc0-8ebb-e225b6b2d3fb" />
+
 # plaint
 
 **Like Paint, but with text.**
