@@ -1,6 +1,6 @@
 <img width="568" height="305" alt="Screenshot 2026-12-17 014516" src="https://github.com/user-attachments/assets/1a35c6cd-56f8-4dc0-8ebb-e225b6b2d3fb" />
 
-[Visit the website](https://buba7a.github.io/plaint/) · [Download plaint](https://github.com/buba7a/plaint/releases/download/v0.5.0-rc1j/plaint-v0.5.0-RC1j-Portable-Windows-x64.zip)
+[Visit the website](https://plaint.app) · [Download plaint](https://github.com/buba7a/plaint/releases/download/v0.5.0-rc1j/plaint-v0.5.0-RC1j-Portable-Windows-x64.zip)
 
 ## Highlights
 
