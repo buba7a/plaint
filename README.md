@@ -3,6 +3,7 @@
 [Visit the website](https://plaint.app) · [Download plaint](https://github.com/buba7a/plaint/releases/download/v0.5.0-rc1j/plaint-v0.5.0-RC1j-Portable-Windows-x64.zip)
 
 ## Highlights
+<img width="749" height="663" alt="plaint-github-page-screen-feature-1" src="https://github.com/user-attachments/assets/3fc828e8-53a9-423d-ba28-a0fa98ea164a" />
 
 - **Select to Copy** — select text and it's automatically copied.
 - **Context action grid** — everyday editing actions in a compact 3×3 layout.
@@ -17,12 +18,9 @@
 
 ## Pick your Flavour
 
-
-
-##
 Signature plaint Light and Dark themes, plus eight additional colour palettes:
 
-Banana · Melon · Peach · Pineapple · Blueberry · Plum · Mint · Cherry
+<img width="797" height="671" alt="plaint-github-page-screen-flavors" src="https://github.com/user-attachments/assets/bed241a2-60c7-424a-9dfb-50299488a45c" />
 
 ## Getting started
 
