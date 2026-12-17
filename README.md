@@ -1,4 +1,5 @@
-<img width="568" height="305" alt="Screenshot 2026-12-17 014516" src="https://github.com/user-attachments/assets/1a35c6cd-56f8-4dc0-8ebb-e225b6b2d3fb" />
+<img width="797" height="894" alt="plaint-github-page-screen" src="https://github.com/user-attachments/assets/48c4f051-a339-4b1b-affc-d9d9c8a265a0" />
+##
 
 [Visit the website](https://plaint.app) · [Download plaint](https://github.com/buba7a/plaint/releases/download/v0.5.0-rc1j/plaint-v0.5.0-RC1j-Portable-Windows-x64.zip)
 
@@ -17,7 +18,7 @@
 
 ## Pick your Flavour
 
-<img width="1589" height="718" alt="plaint-all-flavours" src="https://github.com/user-attachments/assets/4e8ed243-a68d-470a-8a19-4bf4e4ce565d" />
+
 
 ##
 Signature plaint Light and Dark themes, plus eight additional colour palettes:
